@@ -9,3 +9,14 @@
 `where('tavern', 'array-contains', '레전드')`
 * Abyssal  
 `where('tavern', 'array-contains', '심연')`
+
+
+### Ability
+`where('abilityCategories', 'array-contains', 'ability')`
+```
+document('arcana/{arcanaID}').onWrite((change, context) => {
+      // Read abilityDesc1, abilityDesc2, abilityDesc3.
+      // Switch on ability categories
+      // Update arcana/abilityCategories array with matching abilities
+});
+```
