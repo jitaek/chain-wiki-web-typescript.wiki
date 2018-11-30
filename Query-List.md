@@ -8,9 +8,9 @@ https://firebase.google.com/docs/functions/callable
 * Recent  
 `orderBy('uid', 'desc'). endAt(30)`
 * Legend  
-`where('tavern', 'array-contains', '레전드')`
+`where('isLegend', '==', true)`
 * Abyssal  
-`where('tavern', 'array-contains', '심연')`
+`where('isAbyssal', '==', true)`
 
 
 ### Ability
