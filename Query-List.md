@@ -1,3 +1,5 @@
+Implement via Firebase Functions and perform queries server side instead of client side
+https://firebase.google.com/docs/functions/callable
 ### Home
 * Reward  
 `where('isReward', '>=', 0)`
@@ -20,3 +22,7 @@ document('arcana/{arcanaID}').onWrite((change, context) => {
       // Update arcana/abilityCategories array with matching abilities
 });
 ```
+
+
+### Tavern
+`where('tavern', 'array-contains', 'tavernName')`
