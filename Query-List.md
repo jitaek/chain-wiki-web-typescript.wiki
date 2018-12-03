@@ -14,7 +14,7 @@ https://firebase.google.com/docs/functions/callable
 
 
 ### Ability
-`where('abilityCategories', 'array-contains', 'ability')`
+`where('abilityCategories', 'array-contains', ability)`
 ```
 document('arcana/{arcanaID}').onWrite((change, context) => {
       // Read abilityDesc1, abilityDesc2, abilityDesc3.
@@ -29,4 +29,4 @@ document('arcana/{arcanaID}').onWrite((change, context) => {
 
 
 ### Related Arcana
-`where('nameKR', '==', 'nameKR')`
+`where('nameKR', '==', nameKR)`
