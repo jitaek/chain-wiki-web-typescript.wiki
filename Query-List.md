@@ -26,3 +26,7 @@ document('arcana/{arcanaID}').onWrite((change, context) => {
 
 ### Tavern
 `where('tavern', 'array-contains', 'tavernName')`
+
+
+### Related Arcana
+`where('nameKR', '==', 'nameKR')`
